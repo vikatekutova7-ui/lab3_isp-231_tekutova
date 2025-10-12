@@ -161,4 +161,125 @@
 //    val rand3 = (Math.random() * part3.size).toInt()
 //    val phase = "${part1[rand1]} ${part2[rand2]} ${part3[rand3]}"
 //    println("ваш титул: $phase")
+//дз
+//1
+//import kotlin.random.Random
+//fun main(){
+//    println(Random.nextLong())
+//    println(Random.nextFloat())
+//    println(Random.nextDouble())
+//    val target = Random.nextInt(from = 1, until = 50)
+//    print("угадай число от 1 до 50")
+//    while (true) {
+//        print("ведите число: ")
+//        val input = readln().toInt()
+//        when {
+//            input < target -> println("больше")
+//            input > target -> println("меньше")
+//            else -> {
+//                println("поздравляю! ты угадал число: $target")
+//                break
+//            }
+//        }
+//    }
+//2
+//    print("введите строку:")
+//    val input = readln()
+//    val glasnie = "aeiouAEIOUаеёиоуыэюяАЕЁИОУЫЭЮЯ"
+//    var count = 0
+//    for (i in input) {
+//        if (i in glasnie) {
+//            count++
+//        }
+//    }
+//    println("количество гласных букв: $count")
+//3
+//    print("введите число:")
+//    val n = readln().toInt()
+//    var i = n
+//    while (i >= 1) {
+//        println(i)
+//        i--
+//    }
+//4
+//    val len = Random.nextInt(8, 17)
+//    val lowletters = ('a'..'z').toList()
+//    val upletters = ('A'..'Z').toList()
+//    val digits = ('0'..'9').toList()
+//    val special = listOf('!', '@', '#', '$', '%', '^', '&', '*', '(', ')')
+//    val all = lowletters + upletters + digits + special
+//    val password = StringBuilder()
+//    password.append(lowletters.random())
+//    password.append(upletters.random())
+//    password.append(digits.random())
+//    password.append(special.random())
+//    for (i in 4 until len) {
+//        password.append(all.random())
+//    }
+//    println("cгенерированный пароль: $password")
+//}
+//5
+//    println("как тебя зовут?")
+//        val name=readln()
+//        println("сколько тебе лет?")
+//        val age=readln().toInt()
+//        println("какой твой любимый фильм?")
+//        val film=readln()
+//        println("какая твоя любимая игра?")
+//        val game=readln()
+//        val otz=listOf("ты крутой!","умничка","супер!")
+//        println("имя $name")
+//        println("все ответы $age, $film, $game")
+//        println("отзыв $otz")
+//}
+//6
+//        println("N= ")
+//        val n=readln().toInt()
+//        var sum=0
+//        for (i in 1..n){
+//            sum+=i
+//    }
+//    println(sum)
+
+//7
+
+//    for (i in 1..10){
+//    println("бросок $i: ${Random.nextInt(1,7)}")}
+
+//8
+
+
+//    val a = Random.nextInt(0, 6)
+//    val b = Random.nextInt(0, 6)
+//    val c = Random.nextInt(0, 6)
+//    println("Выпало: $a $b $c")
+//    if (a == b && b == c) {
+//        println("джекпот!")
+//    }
+
+
+//9
+//     var balance = Random.nextInt(100, 1001)
+//     var day = 1
+//       while (balance > 0) {
+//           val with = Random.nextInt(10, 101)
+//           balance -= with
+//           if (balance < 0) balance = 0
+//           println("день $day: снято $with, остаток $balance")
+//           day++
+//       }
+
+//       println("деньги закончились")
+
+//10
+//        val days = arrayOf("пн", "вт", "ср", "чт", "пт", "сб", "вс")
+//
+//        for (i in days.indices) {
+//            val temp = Random.nextInt(-10, 31)
+//            println("${days[i]}: $temp°C")
+//
+//            if (temp < 0) {
+//                println(days[i])
+//            }
+//        }
 //}
